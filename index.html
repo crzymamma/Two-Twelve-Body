@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1 maximum-scale=1" />
+        <meta name="description" content="Offering quality work since 2005." />
+        <script>
+        (function () {
+            try {
+                var isChrome = false;
+                if (navigator.userAgentData && navigator.userAgentData.brands) {
+                    isChrome = navigator.userAgentData.brands.some(function (b) {
+                        return b.brand === "Google Chrome";
+                    });
+                } else {
+                    var ua = navigator.userAgent;
+                    isChrome = /Chrome\//.test(ua) && /Google Inc/.test(navigator.vendor) && !/Edg\//.test(ua) && !/OPR\//.test(ua);
+                }
+                if (isChrome) document.documentElement.classList.add("is-chrome");
+            } catch (e) {}
+        })();
+        </script>
+
+        <script>
+        /* Apply saved theme before first paint to avoid flash */
+        (function () {
+            try {
+                var saved = localStorage.getItem("theme");
+                if (saved === "light" || saved === "dark") {
+                    document.documentElement.setAttribute("data-theme", saved);
+                }
+            } catch (e) {}
+        })();
+        </script>
+
+        <script>
+        /* Hide store dot once user has visited */
+        (function () {
+            try {
+                if (localStorage.getItem("storeVisited") === "1") {
+                    document.documentElement.setAttribute("data-store-visited", "");
+                }
+            } catch (e) {}
+        })();
+        </script>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <title>Two Twelve Body</title>
+        <link rel="icon" href="assets/favicon.webp" type="image/icon type">
+    </head>
+
+
+    <body>
+        <div class="layout">
+        <div class="nav">
+            <div class="nav-menu">
+                <div class="nav-bar">
+                    <a href="#home" aria-label="Two Twelve Body home">
+                        <img class="logo-light" src="assets/logo-dark.webp" alt="">
+                        <img class="logo-dark" src="assets/logo-light.webp" alt="">
+                    </a>
+                    <button class="nav-toggle" id="nav-toggle" type="button"
+                            aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+                <div class="nav-panel" id="nav-panel">
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#store">Store</a><span class="dot" aria-hidden="true"></span></li>
+                    </ul>
+                    <button class="theme-toggle" id="theme-toggle" type="button"></button>
+                </div>
+            </div>
+        </div>
+
+        <main class="content" id="content">
+            <section class="view" id="home">
+                <hr>
+                <section>
+                    <h2>Offering quality work since 2005.</h2>
+                    <p>212 Body and Restoration is Ojai's most trusted auto body repair shop for <b>over 20 years.</b></p>
+                    <p>Known for our honesty, integrity, efficiency, and craftsmanship, we strive to deliver only the highest quality work for our community. If your car is in need of repair, feel free to <a href="#contact">call us</a> to schedule a free estimate!</p>
+                    <div class="image-container"><img src="images/shop-sign.webp" alt=""></div>
+                </section>
+                <section>
+                    <h3>Why Choose 212?</h3>
+                    <p>Under California Insurance Code Section 758.5, you have the legal right to choose any licensed auto body shop to repair your car after an accident, regardless of your insurance company. So why choose us?</p>
+                    <p>We understand that trusting a body shop doesn't always come easy. That's why we make it our priority to explain every repair candidly, provide clear and upfront estimates, and keep you updated every step of the way. Clear communication means giving you the complete rundown of your options, so that you can make the most informed decision about your car.</p>
+                    <p>You don't have to just take our word for it. We encourage you to check out our Testimonials page and see what real customers have to say about 212.</p>
+                    <div class="reviews" aria-label="Customer reviews">
+                        <div class="reviews-track">
+                            <article class="review">
+                                <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+                                <p class="review-text">When I was there, I met two other customers that had driven more than an hour away to have their car worked on by Jonny. I guess that says a lot about the quality there. I was amazed.</p>
+                                <p class="review-author grey">Robert Coble</p>
+                            </article>
+                            <article class="review">
+                                <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+                                <p class="review-text">I had some body work done on my car and couldn’t be happier. They were honest, did exactly what they promised, and the car looks great. It’s hard to find people who still do quality work without trying to upsell you. Highly recommend to anyone looking for reliable service.</p>
+                                <p class="review-author grey">Marilyn Sheer</p>
+                            </article>
+                            <article class="review">
+                                <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+                                <p class="review-text">I cannot say enough good things about this shop. My car was a disaster but when I picked it up it looked absolutely brand new, polished and ready to go. I had no clue what to expect as this was my first significant car damage, and I always end up feeling a little taken advantage of at any other place I've gone for car-related issues. However, it was clear that the people at Two Twelve's shop took the time to do the job right and they excelled at that. Johnny also was super helpful in supporting me through the insurance claim process and clearly cares about his customers and their vehicles. In fact, everyone I came in contact with at the shop was incredibly kind and had a great sense of humor. I felt like I was in the loop throughout the process and that if I had any questions Johnny was going to patiently answer all of them. If I need any future work done there is no doubt that I'm heading right back to Two Twelve.</p>
+                                <p class="review-author grey">Shayna Lindquist</p>
+                            </article>
+                            <article class="review">
+                                <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+                                <p class="review-text">Best experience. These guys seriously know what they are doing. I have used them twice now. I completely trust them- super honest, reliable, and so talented! Lots of good car advice too!</p>
+                                <p class="review-author grey">Auriel Entrekin</p>
+                            </article>
+                        </div>
+                    </div>
+                    <a class="button" href="#testimonials">Read All Reviews</a>
+                </section>
+                <section>
+                    <h3>Our Services</h3>
+                    <p>We specialize in all things collision repair. Whether your vehicle needs paint work, frame straightening, dent repair, or parts replaced — we have the ability to fully restore it with utmost care and attention to detail.</p>
+                    <p>Our shop houses the latest and most advanced auto collision repair technology to perform efficient, accurate work.</p>
+                    <a class="button" href="#services">View All Services</a>
+                </section>
+                <section>
+                    <h3>Over 20 Years Of Business</h3>
+                    <p>Since founded, our business has relied entirely on word-of-mouth. We earnestly believe in the value of integrity, and we've let our work speak for itself for over 20 years.</p>
+                    <p>As of 2026, we figured it was time to finally launch our own website. Additionally, as per requests we've received in the past, we have also started offering merch! Check out our store to see our current designs.</p>
+                    <a class="button" href="#store">Get Merch</a>
+                </section>
+            </section>
+
+            <section class="view" id="services" hidden>
+                <hr>
+                <h2>Our Services</h2>
+                <p class="services-lead">We specialize in all things collision repair. From a single scratch to full structural repair, we have the ability to fully restore your vehicle with utmost care and attention to detail.</p>
+
+                <div class="services-grid">
+                    <article class="service">
+                        <span class="service-num">01</span>
+                        <h3>Paint Work</h3>
+                        <p>We meticulously color match and blend for an OEM finish.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">02</span>
+                        <h3>Frame Straightening</h3>
+                        <p>Restoring your vehicle's frame to its proper alignment after a collision.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">03</span>
+                        <h3>Dent Repair</h3>
+                        <p>Removing dents and bringing the panel back to its original shape.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">04</span>
+                        <h3>Unibody Repair</h3>
+                        <p>Repairing the structure of unibody vehicles so they sit and drive true again.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">05</span>
+                        <h3>Truck Bed Repair</h3>
+                        <p>We have the ability to fix or replace your truck bed.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">06</span>
+                        <h3>Parts Replacement</h3>
+                        <p>Replacing damaged or worn parts so your vehicle is fully restored.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">07</span>
+                        <h3>Headlight Polishing</h3>
+                        <p>We properly wet sand and polish cloudy or yellowing headlights to permanently restore them.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">08</span>
+                        <h3>Detailing</h3>
+                        <p>Interior and exterior packages for any size vehicle.</p>
+                        <span class="service-tag">By appointment only</span>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">09</span>
+                        <h3>Suspension &amp; Alignment</h3>
+                        <p>Suspension repair and alignment to keep your vehicle tracking straight after a collision.</p>
+                    </article>
+                    <article class="service">
+                        <span class="service-num">10</span>
+                        <h3>Scratch Removal</h3>
+                        <p>Buffing out scratches and scuffs to restore a smooth surface.</p>
+                    </article>
+                    <div class="services-cta">
+                        <div>
+                            <h3>Not sure what you need?</h3>
+                            <p>Call us to schedule a free estimate.</p>
+                        </div>
+                        <a class="button" href="#contact">Contact Us</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="view" id="testimonials" hidden>
+                <hr>
+                <h2>Testimonials</h2>
+                <p>Read what our customers have to say about their experience.</p>
+
+                <div class="testimonials-list">
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">When I was there, I met two other customers that had driven more than an hour away to have their car worked on by Johnny. I guess that says a lot about the quality there. I was amazed.</p>
+                        <p class="testimonial-author grey">Robert Coble</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">I had some body work done on my car and couldn’t be happier. They were honest, did exactly what they promised, and the car looks great. It’s hard to find people who still do quality work without trying to upsell you. Highly recommend to anyone looking for reliable service.</p>
+                        <p class="testimonial-author grey">Marilyn Sheer</p>
+                    </article>
+                    
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">I cannot say enough good things about this shop. My car was a disaster but when I picked it up it looked absolutely brand new, polished and ready to go. I had no clue what to expect as this was my first significant car damage, and I always end up feeling a little taken advantage of at any other place I've gone for car-related issues. However, it was clear that the people at Two Twelve's shop took the time to do the job right and they excelled at that. Johnny also was super helpful in supporting me through the insurance claim process and clearly cares about his customers and their vehicles. In fact, everyone I came in contact with at the shop was incredibly kind and had a great sense of humor. I felt like I was in the loop throughout the process and that if I had any questions Johnny was going to patiently answer all of them. If I need any future work done there is no doubt that I'm heading right back to Two Twelve.</p>
+                        <p class="testimonial-author grey">Shayna Lindquist</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">Best experience. These guys seriously know what they are doing. I have used them twice now. I completely trust them- super honest, reliable, and so talented! Lots of good car advice too!</p>
+                        <p class="testimonial-author grey">Auriel Entrekin</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">Johnny at Two Twelve Body is fantastic. We have taken multiple vehicles here for repairs. Always a fantastic job and great customer service.</p>
+                        <p class="testimonial-author grey">Nickie Perez</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">I lucked out taking my Van to Johnny at Two Twelve. They took it in immediately, and handled all the insurance hoops. They did a great job and even did a few extra items that were needed. This is a friendly and painless Auto Body experience, so rare these days. I couldn’t be happier with their service.</p>
+                        <p class="testimonial-author grey">Ken Kalb</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">Absolutely the best experience. We dinged our rental car a bit in the neighborhood and was really just hoping to get some advice. Johnny went waaaay above and beyond. Mixed up some paint, popped out the dent and put everything back in place. He even went out of his way and offered to call around for touch-up paint to save us a few bucks. Couldn't have been nicer or more accommodating. He got us back up in an hour.</p>
+                        <p class="testimonial-author grey">Todd Davis</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">Excellent Service and Work. Communication is great, priced reasonably for quality, trustworthy work. Friendly and professional.</p>
+                        <p class="testimonial-author grey">Lisa Williams</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">Johnny was extremely accommodating and friendly. Being newer to town from the Mid-West, I wasn't sure where to take my car for body work. He was highly recommended by State Farm and now I can see why. Not only did my car come back looking fabulous, but they even washed and vacuumed it before i picked it up. He took the time to chat with me and you can tell he genuinely cares about you having the best experience possible. Take your vehicles here - you won't be disappointed!</p>
+                        <p class="testimonial-author grey">Erin Thompson</p>
+                    </article>
+
+                    <article class="testimonial">
+                        <p class="testimonial-stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p class="testimonial-text">Two Twelve does excellent work and I would highly recommend them. I live in Ventura and make the trip up to Ojai for my body work.</p>
+                        <p class="testimonial-author grey">Aaron Gaston</p>
+                    </article>
+                </div>
+
+                <p>To read more reviews or post your own, visit our <a href="https://www.yelp.com/biz/two-twelve-body-and-restoration-ojai" target="_blank">Yelp</a> or <a href="https://maps.app.goo.gl/pGdRPnR2Uh8Ap36z8">Google</a> business pages.</p>
+            </section>
+
+            <section class="view" id="about" hidden>
+                <hr>
+                <h2>About Us</h2>
+                <p>212 Body & Restoration was founded by Johnny Sautto, who grew up in Ojai after his family immigrated from Naples, Italy.</p>
+                <p>In 1991, Johnny started his first business at 21, working in automotive repair and detailing right here in Ojai. As a car enthusiast, he loves to modify his own vehicles and competed in shows and stereo competitions.</p>
+
+                <div class="photo-shuffle" role="group" aria-roledescription="carousel" aria-label="Film photos">
+                    <div class="photo-deck">
+                        <figure class="photo"><img src="images/johnny-washing1.jpg" alt="Film scan 1" loading="lazy" draggable="false"></figure>
+                        <figure class="photo"><img src="images/280-rear.jpg" alt="Film scan 2" loading="lazy" draggable="false"></figure>
+                        <figure class="photo"><img src="images/johnny-washing2.jpg" alt="Film scan 3" loading="lazy" draggable="false"></figure>
+                        <figure class="photo"><img src="images/300zx-rear.jpg" alt="Film scan 4" loading="lazy" draggable="false"></figure>
+                        <figure class="photo"><img src="images/300zx-front.jpg" alt="Film scan 5" loading="lazy" draggable="false"></figure>
+                        <figure class="photo"><img src="images/280-front.jpg" alt="Film scan 8" loading="lazy" draggable="false"></figure>
+                    </div>
+                    <div class="photo-controls">
+                        <button class="photo-btn photo-prev" type="button" aria-label="Previous photo">&larr;</button>
+                        <button class="photo-btn photo-next" type="button" aria-label="Next photo">&rarr;</button>
+                        <span class="photo-count" aria-live="polite"></span>
+                    </div>
+                </div>
+                <p>Johnny would go on to open a shop in Ventura, where he specialized in automotive restoration and custom builds. Around 2005, he would move his business back to Ojai, focusing on collision repair.</p>
+                <p>In his 35+ years of work and passion for cars, Johnny has experience in just about every sector of automotive repair and restoration. Along with his technical skill, his love for helping customers has propelled his business purely from word-of-mouth for more than 20 years.</p>
+                <p>Today, our mission is the same as when we started: Provide our customers with honest, efficient, and beautiful work, always keeping their interests as our top priority.</p>
+            </section>
+
+            <section class="view" id="contact" hidden>
+                <hr>
+                <h2>Contact</h2>
+
+                <div class="contact-top">
+                    <div class="contact-info">
+                        <h3>Hours</h3>
+                        <dl class="hours">
+                            <div><dt>Monday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+                            <div><dt>Tuesday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+                            <div><dt>Wednesday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+                            <div><dt>Thursday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+                            <div><dt>Friday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+                            <div><dt>Saturday</dt><dd>Closed</dd></div>
+                            <div><dt>Sunday</dt><dd>Closed</dd></div>
+                        </dl>
+
+                        <h3>Location</h3>
+                        <p>
+                            212 Bryant St<br>
+                            Ojai, CA 93023
+                        </p>
+                        <p><a href="tel:+18056400206">(805) 640-0206</a></p>
+                        <a class="button" href="https://www.google.com/maps/dir//''/data=!4m7!4m6!1m1!4e2!1m2!1m1!1s0x80e9a535f43af015:0xaad2a2fa88321d64!3e0?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF" target="_blank" rel="noopener">Get Directions</a>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe
+                            title="Map showing the location of Two Twelve Body"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3290.2131024236883!2d-119.236746!3d34.446737999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80e9a535f43af015%3A0xaad2a2fa88321d64!2sTwo%20Twelve%20Body%20%26%20Restoration!5e0!3m2!1sen!2sus!4v1791744190309!5m2!1sen!2sus"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <h3 class="faq-heading">Frequently Asked Questions</h3>
+                <div class="faq">
+                    <details>
+                        <summary>Do you offer free estimates?</summary>
+                        <p>Yes. Call us to schedule a free estimate, and we'll walk you through the repair and the cost before any work begins.</p>
+                    </details>
+                    <details>
+                        <summary>Do I have to use the body shop my insurance tells me to?</summary>
+                        <p>No. Under California Insurance Code Section 758.5, you have the legal right to choose any licensed auto body shop to repair your car, regardless of your insurance company.</p>
+                    </details>
+                    <details>
+                        <summary>Can you help with my insurance claim?</summary>
+                        <p>Yes. We can support you through the insurance claim process and answer your questions along the way.</p>
+                    </details>
+                    <details>
+                        <summary>What kinds of repairs do you do?</summary>
+                        <p>We specialize in collision repair, including paint work, frame straightening, dent repair, and parts replacement.</p>
+                    </details>
+                    <details>
+                        <summary>Do you sell merch?</summary>
+                        <p>We do. Check out our <a href="#store">store</a> to see our current designs.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="view" id="store" hidden>
+                <hr>
+                <h2>Store</h2>
+                <p>Store content goes here.</p>
+            </section>
+
+            <footer class="site-footer">
+                <p class="footer-legal grey">&copy; <span id="footer-year">2026</span> 212 Body &amp; Restoration. All rights reserved.</p>
+            </footer>
+        </main>
+        </div>
+
+        <script>
+        /* Show section */
+        (function () {
+            var views = document.querySelectorAll(".view");
+            var links = document.querySelectorAll(".nav a[href^='#']");
+
+            function show() {
+                var id = location.hash.slice(1);
+                var target = document.getElementById(id);
+                if (!target || !target.classList.contains("view")) id = "home";
+
+                views.forEach(function (v) { v.hidden = v.id !== id; });
+                links.forEach(function (a) {
+                    if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page");
+                    else a.removeAttribute("aria-current");
+                });
+
+                if (id === "store") {
+                    document.documentElement.setAttribute("data-store-visited", "");
+                    try { localStorage.setItem("storeVisited", "1"); } catch (e) {}
+                }
+
+                window.scrollTo(0, 0);
+            }
+
+            window.addEventListener("hashchange", show);
+            show();
+        })();
+        </script>
+
+        <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById("theme-toggle");
+            var mq = window.matchMedia("(prefers-color-scheme: dark)");
+
+            function current() {
+                return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light");
+            }
+            function render() {
+                btn.textContent = current() === "dark" ? "Light mode" : "Dark mode";
+            }
+            btn.addEventListener("click", function () {
+                var next = current() === "dark" ? "light" : "dark";
+                root.setAttribute("data-theme", next);
+                try { localStorage.setItem("theme", next); } catch (e) {}
+                render();
+            });
+            mq.addEventListener("change", render);
+            render();
+        })();
+        </script>
+
+        <script>
+        /* Review Scroller */
+        (function () {
+            var scroller = document.querySelector(".reviews");
+            if (!scroller) return;
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+            var track = scroller.querySelector(".reviews-track");
+            Array.from(track.children).forEach(function (card) {
+                var clone = card.cloneNode(true);
+                clone.setAttribute("aria-hidden", "true");
+                track.appendChild(clone);
+            });
+            scroller.classList.add("is-ready");
+
+            var speed = 35;   // pixels per second
+            var easeMs = 400; // Slow down/speed up time
+
+            var anim = track.animate(
+                [{ transform: "translateX(0)" }, { transform: "translateX(-50%)" }],
+                { duration: (track.scrollWidth / 2 / speed) * 1000, iterations: Infinity, easing: "linear" }
+            );
+
+            var target = 1, rate = 1, last = 0, raf = 0;
+
+            function step(now) {
+                var dt = last ? now - last : 16;
+                last = now;
+                rate += (target - rate) * (1 - Math.exp(-dt / easeMs * 3));
+                if (Math.abs(target - rate) < 0.005) rate = target;
+                anim.playbackRate = rate;
+                if (rate !== target) raf = requestAnimationFrame(step);
+                else last = 0;
+            }
+
+            function ease(to) {
+                target = to;
+                cancelAnimationFrame(raf);
+                last = 0;
+                raf = requestAnimationFrame(step);
+            }
+
+            scroller.addEventListener("mouseenter", function () { ease(0); });
+            scroller.addEventListener("mouseleave", function () { ease(1); });
+        })();
+        </script>
+
+        <script>
+        document.getElementById("footer-year").textContent = new Date().getFullYear();
+        </script>
+        <script>
+        /* Mobile menu */
+        (function () {
+            var nav = document.querySelector(".nav");
+            var btn = document.getElementById("nav-toggle");
+            var mq = window.matchMedia("(max-width: 700px)");
+
+            function setOpen(open) {
+                nav.classList.toggle("is-open", open);
+                btn.setAttribute("aria-expanded", open);
+                btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+            }
+
+            btn.addEventListener("click", function () {
+                setOpen(!nav.classList.contains("is-open"));
+            });
+
+            /* Close after choosing a link (also covers tapping the current page) */
+            nav.querySelectorAll("a").forEach(function (a) {
+                a.addEventListener("click", function () { setOpen(false); });
+            });
+
+            /* Close on outside tap or Escape */
+            document.addEventListener("click", function (e) {
+                if (!nav.contains(e.target)) setOpen(false);
+            });
+            document.addEventListener("keydown", function (e) {
+                if (e.key === "Escape" && nav.classList.contains("is-open")) {
+                    setOpen(false);
+                    btn.focus();
+                }
+            });
+
+            /* Reset if the window is resized past the breakpoint */
+            mq.addEventListener("change", function () { setOpen(false); });
+        })();
+        </script>
+        <script>
+        /* About: photo shuffle */
+        (function () {
+            var stage = document.querySelector(".photo-shuffle");
+            if (!stage) return;
+
+            var deck = stage.querySelector(".photo-deck");
+            var cards = Array.from(deck.querySelectorAll(".photo"));
+            var prevBtn = stage.querySelector(".photo-prev");
+            var nextBtn = stage.querySelector(".photo-next");
+            var count = stage.querySelector(".photo-count");
+            var N = cards.length;
+            if (!N) return;
+
+            var current = 0;
+            var lastW = 0;
+            var VISIBLE = 2; /* photos fanned out on each side of the front one */
+            var rots  = [-6, 4, -3, 7, -5, 3, -7, 5];
+            var lifts = [8, -4, 10, -2, 6, -6, 4, -8];
+
+            function pad(n) { return n < 10 ? "0" + n : "" + n; }
+
+            /* Signed distance from the front photo, wrapped around the deck */
+            function offset(i) {
+                var d = ((i - current) % N + N) % N;
+                if (d > N / 2) d -= N;
+                return d;
+            }
+
+            function layout() {
+                var W = deck.clientWidth;
+                if (!W) return;
+                lastW = W;
+
+                var pw = W < 560 ? W * 0.66 : Math.min(W * 0.44, 400);
+                var inset = 14; /* keeps tilted corners inside the container */
+                var step = (W - pw - inset * 2) / (VISIBLE * 2);
+                var mid = (W - pw) / 2;
+
+                cards.forEach(function (c, i) {
+                    var d = offset(i);
+                    var a = Math.abs(d);
+                    var shown = a <= VISIBLE;
+                    var x = shown ? mid + d * step : mid;
+                    var rot = d === 0 ? rots[i % rots.length] * 0.35 : rots[i % rots.length];
+                    var y = d === 0 ? 0 : lifts[i % lifts.length];
+                    var s = d === 0 ? 1 : 1 - a * 0.03;
+
+                    c.style.width = pw + "px";
+                    c.style.transform = "translate3d(" + x + "px," + y + "px,0) rotate(" + rot + "deg) scale(" + s + ")";
+                    c.style.opacity = shown ? 1 : 0;
+                    c.style.zIndex = shown ? 10 - a : 0;
+                    c.style.pointerEvents = shown ? "auto" : "none";
+                    c.setAttribute("aria-hidden", d === 0 ? "false" : "true");
+                    c.classList.toggle("is-current", d === 0);
+                });
+
+                deck.style.height = (cards[0].offsetHeight + 56) + "px";
+                count.textContent = pad(current + 1) + " / " + pad(N);
+            }
+
+            function go(i) {
+                current = ((i % N) + N) % N;
+                layout();
+            }
+
+            deck.classList.add("is-ready");
+            layout();
+
+            if (N < 2) {
+                stage.querySelector(".photo-controls").hidden = true;
+                return;
+            }
+
+            prevBtn.addEventListener("click", function () { go(current - 1); });
+            nextBtn.addEventListener("click", function () { go(current + 1); });
+
+            /* Click a fanned-out photo to bring it to the front */
+            var moved = false;
+            cards.forEach(function (c, i) {
+                c.addEventListener("click", function () {
+                    if (!moved && i !== current) go(i);
+                });
+            });
+
+            /* Swipe */
+            var startX = 0, down = false;
+            deck.addEventListener("pointerdown", function (e) {
+                down = true; moved = false; startX = e.clientX;
+            });
+            deck.addEventListener("pointerup", function (e) {
+                if (!down) return;
+                down = false;
+                var dx = e.clientX - startX;
+                if (Math.abs(dx) > 40) {
+                    moved = true;
+                    go(dx < 0 ? current + 1 : current - 1);
+                }
+            });
+            deck.addEventListener("pointercancel", function () { down = false; });
+
+            /* Arrow keys while focus is inside the slider */
+            stage.addEventListener("keydown", function (e) {
+                if (e.key === "ArrowRight") { go(current + 1); }
+                else if (e.key === "ArrowLeft") { go(current - 1); }
+            });
+
+            /* Re-layout */
+            if ("ResizeObserver" in window) {
+                new ResizeObserver(function () {
+                    if (deck.clientWidth !== lastW) layout();
+                }).observe(deck);
+            } else {
+                window.addEventListener("resize", layout);
+            }
+        })();
+        </script>
+    </body>
